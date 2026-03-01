@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ultimate Birthday Experience 🎂</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="music" loop>
+    <source src="birthday.mp3" type="audio/mpeg">
+</audio>
+
+<div id="balloons"></div>
+<div id="sparkles"></div>
+<div id="hearts"></div>
+
+<div class="container">
+    <h1 class="glow">🎂 Happy Birthday 🎂</h1>
+
+    <div class="quote-box">
+        <p id="quote">Click for your magical wish 💖</p>
+    </div>
+
+    <button onclick="newQuote()">New Wish ✨</button>
+    <button onclick="celebrate()">Celebrate 🎆</button>
+    <button onclick="toggleMusic()">Music 🎵</button>
+    <button onclick="toggleTheme()">Dark/Light 🌙</button>
+    <button onclick="speakWish()">Voice Surprise 🎤</button>
+
+    <!-- Cards -->
+    <div class="cards-section">
+
+        <div class="card flip-card">
+            <div class="flip-inner">
+                <div class="flip-front">💌 Open Me</div>
+                <div class="flip-back">You are truly magical ✨</div>
+            </div>
+        </div>
+
+        <div class="card pop-card">🎂 Cake + Joy = You!</div>
+        <div class="card slide-card">🌟 Shine Bright Always</div>
+        <div class="card float-card">💖 You Deserve Everything</div>
+        <div class="card shake-card">🎊 Click Me!</div>
+
+    </div>
+
+    <!-- Scratch -->
+    <div class="scratch-container">
+        <h2>🎁 Scratch to Reveal 🎁</h2>
+        <canvas id="scratchCanvas" width="300" height="150"></canvas>
+        <div class="secret-message">
+            💎 You are one in a billion! 💎
+        </div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
